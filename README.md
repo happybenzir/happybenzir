@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:c2410c&height=220&section=header&text=Farhana%20Sultana%20Benazir&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Data%20Science%20%26%20ML%20Enthusiast&descSize=18&descAlignY=58&animation=fadeIn" alt="Farhana Sultana Benazir" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:c2410c&height=220&section=header&text=Farhana%20Sultana%20Benazir&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Data%20Science%20and%20ML%20Enthusiast&descSize=18&descAlignY=58&animation=fadeIn" alt="Farhana Sultana Benazir" width="100%"/>
 </p>
 
 <p align="center">
@@ -104,8 +104,8 @@ collect bank data ─► preprocess (nulls, class balance) ─► train/test spl
 ## 📈 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=happybenzir&show_icons=true&hide_border=true&bg_color=00000000&title_color=0f766e&icon_color=c2410c&text_color=7f7f7f" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=happybenzir&layout=compact&hide_border=true&bg_color=00000000&title_color=0f766e&text_color=7f7f7f" alt="Top languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=happybenzir&show_icons=true&hide_border=true&bg_color=00000000&title_color=0f766e&icon_color=c2410c&text_color=7f7f7f" alt="GitHub stats"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=happybenzir&layout=compact&hide_border=true&bg_color=00000000&title_color=0f766e&text_color=7f7f7f" alt="Top languages"/>
 </p>
 
 <p align="center">
