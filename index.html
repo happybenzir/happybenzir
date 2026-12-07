@@ -1,389 +1,785 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-	<meta charset="utf-8">
-	<title>Farhana Sultana Benzir</title>
-	
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.11.2/css/all.css">
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farhana Sultana Benazir</title>
+<meta name="description" content="Farhana Sultana Benazir — software engineer and machine learning researcher. Portfolio, experience, and thesis on predicting business loan approval with machine learning.">
+<meta property="og:title" content="Farhana Sultana Benazir — Software Engineer">
+<meta property="og:description" content="Software engineer with ~3 years of experience and an ML thesis on business loan approval prediction.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23fff'%3EFB%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f7f4ee; --bg-2:#efeae0; --surface:#fffdf9; --ink:#1c1b18; --ink-2:#45423c; --muted:#77726a;
+  --line:#e2dcd0; --accent:#0f766e; --accent-ink:#ffffff; --accent-soft:#d5ece8;
+  --warm:#c2410c; --warm-soft:#fbe3d4; --gold:#b7791f; --violet:#6d28d9;
+  --shadow:0 1px 2px rgba(28,27,24,.05),0 8px 30px rgba(28,27,24,.06);
+  --radius:18px; --maxw:1120px;
+  --serif:"Fraunces",Georgia,serif; --sans:"Manrope",system-ui,-apple-system,Segoe UI,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#12110f; --bg-2:#1a1916; --surface:#1d1c19; --ink:#f2eee6; --ink-2:#cfc9bd; --muted:#9a9488;
+    --line:#2f2d28; --accent:#2dd4bf; --accent-ink:#06201d; --accent-soft:#123b36;
+    --warm:#fb923c; --warm-soft:#3a2214; --gold:#f6c453; --violet:#a78bfa;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.25); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12110f; --bg-2:#1a1916; --surface:#1d1c19; --ink:#f2eee6; --ink-2:#cfc9bd; --muted:#9a9488;
+  --line:#2f2d28; --accent:#2dd4bf; --accent-ink:#06201d; --accent-soft:#123b36;
+  --warm:#fb923c; --warm-soft:#3a2214; --gold:#f6c453; --violet:#a78bfa;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.25); color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;overflow-x:hidden;transition:background .3s,color .3s}
+a{color:inherit}
+img,svg,canvas{display:block;max-width:100%}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+@media (max-width:600px){.wrap{padding:0 16px}body{font-size:16px}}
+.mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.04em;text-transform:uppercase}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
 
-	<script type="text/javascript" src="js/jquery.min.js"></script>
-	<script type="text/javascript" src="js/bootstrap.min.js"></script>
-	<script type="text/javascript" src="js/anime.min.js"></script>
+/* NAV */
+header.nav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid transparent;transition:border-color .3s}
+header.nav.scrolled{border-bottom-color:var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700}
+.mark{width:36px;height:36px;border-radius:11px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:15px}
+.nav-links{display:flex;gap:4px;list-style:none}
+.nav-links a{text-decoration:none;color:var(--ink-2);font-weight:500;font-size:.92rem;padding:8px 12px;border-radius:999px;transition:background .2s,color .2s}
+.nav-links a:hover,.nav-links a.active{background:var(--bg-2);color:var(--ink)}
+.nav-actions{display:flex;gap:8px;align-items:center}
+.icon-btn{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:transform .2s,border-color .2s}
+.icon-btn:hover{transform:translateY(-1px);border-color:var(--accent)}
+.icon-btn svg{width:18px;height:18px}
+.menu-btn{display:none}
+@media (max-width:880px){
+  .menu-btn{display:grid}
+  .nav-links{position:fixed;inset:68px 0 auto 0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px 20px;transform:translateY(-120%);transition:transform .3s;z-index:-1}
+  .nav-links.open{transform:none}
+  .nav-links a{display:block;padding:12px 14px}
+}
 
-	<link rel="stylesheet" href="css/bootstrap.min.css">
-	<link rel="stylesheet" type="text/css" href="css/stylesheet.css">
+/* HERO */
+.hero{position:relative;padding:72px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+@media (max-width:880px){.hero-grid{grid-template-columns:1fr;gap:36px}.hero{padding:40px 0 32px}}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:.85rem;color:var(--ink-2);box-shadow:var(--shadow)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);animation:pulse 2.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px transparent}}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.6rem,6.4vw,4.6rem);line-height:1.02;letter-spacing:-.025em;margin:22px 0 18px}
+h1 em{font-style:italic;color:var(--accent);font-weight:400}
+.lede{font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--ink-2);max-width:56ch}
+.lede strong{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:14px;font-weight:600;text-decoration:none;font-size:.95rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--ink-2)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn svg{width:17px;height:17px}
+.socials{display:flex;gap:10px;margin-top:28px;align-items:center;color:var(--muted);font-size:.9rem}
+.socials a{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line);color:var(--ink-2);transition:all .2s}
+.socials a:hover{color:var(--accent);border-color:var(--accent);transform:translateY(-2px)}
+.socials svg{width:18px;height:18px}
+
+.viz-card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:18px;box-shadow:var(--shadow)}
+.viz-card canvas{width:100%;aspect-ratio:1/1;border-radius:16px;background:var(--bg-2)}
+.viz-head{display:flex;justify-content:space-between;align-items:center;padding:4px 6px 14px;color:var(--muted)}
+.legend{display:flex;gap:14px;font-size:.8rem;color:var(--ink-2);padding:14px 6px 2px;flex-wrap:wrap}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.float-badge{position:absolute;left:-22px;bottom:64px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 16px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center}
+.float-badge b{font-family:var(--serif);font-size:1.7rem;line-height:1;color:var(--accent)}
+.float-badge small{display:block;color:var(--muted);font-size:.75rem;line-height:1.3}
+@media (max-width:600px){.float-badge{left:12px;bottom:58px;padding:10px 12px}.float-badge b{font-size:1.35rem}}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:56px}
+.stat{background:var(--surface);padding:24px 22px}
+.stat b{font-family:var(--serif);font-size:clamp(1.9rem,3.5vw,2.6rem);font-weight:600;letter-spacing:-.02em;display:block;line-height:1.1}
+.stat span{color:var(--muted);font-size:.88rem}
+@media (max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* SECTIONS */
+section{padding:88px 0;scroll-margin-top:68px}
+@media (max-width:600px){section{padding:64px 0}}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.eyebrow{color:var(--accent);display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:28px;height:1.5px;background:currentColor}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,4.2vw,3rem);letter-spacing:-.02em;line-height:1.1;margin-top:10px}
+.sec-head p{color:var(--ink-2);max-width:46ch}
+.alt{background:var(--bg-2)}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+@media (max-width:600px){.card{padding:20px}}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
+@media (max-width:880px){.about-grid{grid-template-columns:1fr}}
+.about-text p{font-size:1.1rem;color:var(--ink-2);margin-bottom:16px}
+.about-text p:first-child::first-letter{font-family:var(--serif);float:left;font-size:3.6rem;line-height:.9;padding:6px 10px 0 0;color:var(--accent);font-weight:600}
+.facts{list-style:none;display:grid;gap:14px}
+.facts li{display:flex;gap:14px;align-items:flex-start}
+.facts .ic{flex:none;width:38px;height:38px;border-radius:11px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center}
+.facts .ic svg{width:18px;height:18px}
+.facts small{display:block;color:var(--muted);font-size:.8rem}
+.facts b{font-weight:600;font-size:.97rem}
+
+/* EXPERIENCE */
+.timeline{position:relative;display:grid;gap:20px}
+.job{display:grid;grid-template-columns:200px 1fr;gap:28px}
+@media (max-width:720px){.job{grid-template-columns:1fr;gap:10px}}
+.job-when{color:var(--muted);padding-top:30px}
+.job-when b{display:block;color:var(--ink);font-family:var(--sans);text-transform:none;letter-spacing:0;font-size:1rem;font-weight:600;margin-top:4px}
+@media (max-width:720px){.job-when{padding-top:0}}
+.job h3{font-family:var(--serif);font-size:1.45rem;font-weight:600;letter-spacing:-.01em}
+.job .org{color:var(--accent);font-weight:600;font-size:.95rem}
+.job ul{margin:14px 0 0 0;list-style:none;display:grid;gap:8px;color:var(--ink-2)}
+.job ul li{position:relative;padding-left:22px}
+.job ul li::before{content:"";position:absolute;left:2px;top:.68em;width:8px;height:8px;border-radius:2px;background:var(--warm);transform:rotate(45deg)}
+.ladder{display:grid;gap:0;margin-top:20px;border-left:2px solid var(--line);margin-left:6px}
+.rung{position:relative;padding:0 0 18px 24px}
+.rung:last-child{padding-bottom:0}
+.rung::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--surface);border:3px solid var(--line)}
+.rung.now::before{border-color:var(--accent);background:var(--accent)}
+.rung .r-title{font-weight:700}
+.rung .r-when{color:var(--muted);font-size:.85rem;margin-left:8px}
+.rung p{color:var(--ink-2);font-size:.95rem;margin-top:2px}
+.tag{display:inline-block;font-family:var(--mono);font-size:.7rem;padding:3px 8px;border-radius:6px;background:var(--accent-soft);color:var(--accent);margin-left:8px;vertical-align:middle;text-transform:uppercase;letter-spacing:.05em}
+
+/* RESEARCH */
+.research-hero{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;margin-bottom:28px}
+@media (max-width:880px){.research-hero{grid-template-columns:1fr}}
+.thesis-title{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.2;font-weight:600;letter-spacing:-.01em;margin:10px 0 14px}
+.thesis-meta{color:var(--muted);font-size:.9rem;margin-bottom:18px}
+.steps{list-style:none;counter-reset:s;display:grid;gap:10px;margin-top:18px}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:baseline;color:var(--ink-2)}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--mono);font-size:.8rem;color:var(--warm);flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--mono);font-size:.76rem;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink-2)}
+.chip.target{border-color:var(--warm);color:var(--warm);background:var(--warm-soft)}
+
+.results{display:grid;grid-template-columns:1.35fr .65fr;gap:20px}
+@media (max-width:980px){.results{grid-template-columns:1fr}}
+.chart-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.chart-top h3,.cm h3{font-size:1.05rem;font-weight:700}
+.chart-legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.82rem;color:var(--ink-2)}
+.chart-legend span{display:inline-flex;align-items:center;gap:6px}
+.chart-legend i{width:11px;height:11px;border-radius:50%}
+.dotplot{display:grid;gap:4px}
+.row{display:grid;grid-template-columns:130px 1fr 52px;align-items:center;gap:14px;padding:10px 12px;border-radius:12px;cursor:pointer;border:1px solid transparent;transition:background .2s,border-color .2s;background:none;color:inherit;font:inherit;text-align:left;width:100%}
+.row:hover{background:var(--bg-2)}
+.row.sel{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,transparent)}
+.row .name{font-weight:600;font-size:.95rem}
+.row .acc{font-family:var(--mono);font-size:.85rem;text-align:right;color:var(--ink-2)}
+@media (max-width:600px){.row{grid-template-columns:92px 1fr 42px;gap:8px;padding:10px 6px}.row .name{font-size:.85rem}}
+.track{position:relative;height:28px}
+.track::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:var(--line);transform:translateY(-50%)}
+.track .rng{position:absolute;top:50%;height:4px;background:color-mix(in srgb,var(--ink) 25%,transparent);transform:translateY(-50%);border-radius:2px;transition:left .6s,width .6s}
+.track .pt{position:absolute;top:50%;width:14px;height:14px;border-radius:50%;transform:translate(-50%,-50%) scale(0);border:2px solid var(--surface);transition:left .8s cubic-bezier(.2,.8,.2,1),transform .5s}
+.in .track .pt{transform:translate(-50%,-50%) scale(1)}
+.axis{display:grid;grid-template-columns:130px 1fr 52px;gap:14px;padding:6px 12px 0;color:var(--muted)}
+@media (max-width:600px){.axis{grid-template-columns:92px 1fr 42px;gap:8px;padding:6px 6px 0}}
+.ticks{position:relative;height:18px;font-family:var(--mono);font-size:.7rem}
+.ticks span{position:absolute;transform:translateX(-50%)}
+.chart-note{color:var(--muted);font-size:.82rem;margin-top:14px}
+
+.cm-grid{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px;margin-top:16px;font-size:.8rem}
+.cm-grid .lbl{color:var(--muted);display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--mono);font-size:.68rem;text-transform:uppercase;letter-spacing:.04em;padding:4px}
+.cell{aspect-ratio:1.25/1;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:background .4s}
+.cell b{font-family:var(--serif);font-size:1.9rem;font-weight:600;line-height:1}
+.cell small{font-family:var(--mono);font-size:.66rem;opacity:.85;margin-top:4px;text-transform:uppercase}
+.cm-metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.cm-metrics div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.cm-metrics small{color:var(--muted);font-size:.75rem;display:block}
+.cm-metrics b{font-family:var(--serif);font-size:1.35rem;font-weight:600}
+.winner{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:600;color:var(--warm);background:var(--warm-soft);border-radius:999px;padding:3px 10px;margin-left:8px}
+
+/* SKILLS */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.skill-card h3{font-size:1.05rem;font-weight:700;margin:14px 0 14px}
+.skill-ic{width:44px;height:44px;border-radius:13px;display:grid;place-items:center}
+.skill-ic svg{width:22px;height:22px}
+.skill-card:nth-child(1) .skill-ic{background:var(--accent-soft);color:var(--accent)}
+.skill-card:nth-child(2) .skill-ic{background:var(--warm-soft);color:var(--warm)}
+.skill-card:nth-child(3) .skill-ic{background:color-mix(in srgb,var(--violet) 16%,transparent);color:var(--violet)}
+.skill-card:nth-child(4) .skill-ic{background:color-mix(in srgb,var(--gold) 18%,transparent);color:var(--gold)}
+.skill-card{transition:transform .25s}
+.skill-card:hover{transform:translateY(-4px)}
+
+/* EDUCATION */
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:880px){.edu-grid{grid-template-columns:1fr}}
+.edu-main{grid-row:span 2}
+.edu-main h3{font-family:var(--serif);font-size:1.6rem;font-weight:600;line-height:1.2;margin:10px 0 6px}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+.kv div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px}
+.kv small{color:var(--muted);font-size:.75rem;display:block}
+.kv b{font-family:var(--serif);font-size:1.25rem;font-weight:600}
+@media (max-width:480px){.kv{grid-template-columns:1fr 1fr}}
+.course-h{margin:20px 0 10px;color:var(--muted)}
+.cert{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--line)}
+.cert:first-of-type{border-top:0;padding-top:4px}
+.cert .yr{font-family:var(--mono);font-size:.75rem;color:var(--muted);flex:none;width:70px;padding-top:3px}
+.cert b{display:block;font-weight:600}
+.cert span{color:var(--muted);font-size:.9rem}
+.lang-bars{display:grid;gap:12px;margin-top:8px}
+.lang{display:grid;grid-template-columns:90px 1fr auto;gap:12px;align-items:center;font-size:.92rem}
+.lang .bar{height:8px;background:var(--bg-2);border-radius:99px;overflow:hidden}
+.lang .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--warm));border-radius:99px}
+
+/* LEADERSHIP */
+.lead-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media (max-width:880px){.lead-grid{grid-template-columns:1fr}}
+.lead-grid .card .mono{color:var(--warm)}
+.lead-grid h3{font-family:var(--serif);font-size:1.3rem;font-weight:600;margin:10px 0 4px;line-height:1.25}
+.lead-grid .org{color:var(--muted);font-size:.9rem}
+.lead-grid p{color:var(--ink-2);margin-top:12px;font-size:.95rem}
+
+/* CONTACT */
+.contact{text-align:center;padding:96px 0}
+.contact h2{font-size:clamp(2.3rem,6vw,4.2rem);max-width:16ch;margin:14px auto 18px}
+.contact h2 em{color:var(--accent);font-weight:400}
+.contact p{color:var(--ink-2);max-width:52ch;margin:0 auto}
+.contact .cta{justify-content:center}
+.copy-ok{color:var(--accent);font-size:.85rem;height:1.2em;margin-top:12px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
 </head>
+<body>
 
-<body data-spy="scroll" data-target="#myNavbar" data-offset="50">
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand" aria-label="Home"><span class="mark">FB</span><span>Farhana Benazir</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle colour theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
 
-		<nav id="myNavbar" class="navbar fixed-top navbar-expand-sm navbar-dark bg-dark">
-			<a class="navbar-brand" href="#personalinfo">Home</a>
-			<button class="navbar-toggler togg-button" type="button" data-toggle="collapse" data-target="#navbarToggler" aria-controls="navbarToggler" aria-expanded="false" aria-label="Toggle navigation">
-				<div class="animated-icon"><span></span><span></span><span></span><span></span>
-				</div>
-			</button>
-			<div class="collapse navbar-collapse" id="navbarToggler">
-				<ul class="navbar-nav ml-auto">
-					<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-					<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-					<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-					
-					<li class="nav-item"><a class="nav-link" href="#link">Contact</a></li>
-					<li class="nav-item"><a class="nav-link" href="resume/fsbenzir_resume.pdf" target="_blank" rel="noreferrer noopener" role="button" aria-label="Resume/CV">Resume</a></li>
-				</ul>
-			</div>
-		</nav>
+<main>
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="pill reveal"><span class="dot"></span>Seeking postgraduate study in Data Science &amp; ML</span>
+        <h1 class="reveal">Software engineer who teaches <em>data</em> to make decisions.</h1>
+        <p class="lede reveal">I'm <strong>Farhana Sultana Benazir</strong> — a CSE graduate from Daffodil International University with <strong>almost three years</strong> building commercial web applications at DevsNest OPC, and a thesis on <strong>predicting business loan approval</strong> with machine learning.</p>
+        <div class="cta reveal">
+          <a href="#research" class="btn primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-6"/></svg>
+            Explore my research
+          </a>
+          <a href="#contact" class="btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            Get in touch
+          </a>
+        </div>
+        <div class="socials reveal">
+          <a href="https://github.com/happybenzir" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+          <a href="https://www.linkedin.com/in/fs-benzir-52938917a" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+          <a href="mailto:fsbenzir@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+          <span>Dhaka, Bangladesh</span>
+        </div>
+      </div>
 
-	<canvas id="canvas">
-		<h1>Hey</h1>
+      <div class="viz-card reveal" aria-label="Animated illustration of a classifier separating approved and rejected loan applications">
+        <div class="viz-head"><span class="mono">loan_approval.classify()</span><span class="mono" id="vizAcc">acc —</span></div>
+        <canvas id="boundary" width="600" height="600"></canvas>
+        <div class="legend">
+          <span><i style="background:var(--accent)"></i>Approved</span>
+          <span><i style="background:var(--warm)"></i>Rejected</span>
+          <span><i style="background:var(--ink);border-radius:2px;height:2px;width:16px"></i>Decision boundary</span>
+        </div>
+        <div class="float-badge">
+          <b>98%</b>
+          <small>Random Forest<br>test accuracy</small>
+        </div>
+      </div>
+    </div>
 
+    <div class="stats reveal">
+      <div class="stat"><b data-count="3" data-prefix="~">0</b><span>Years in software engineering</span></div>
+      <div class="stat"><b data-count="5">0</b><span>ML models trained &amp; compared</span></div>
+      <div class="stat"><b data-count="98" data-suffix="%">0</b><span>Best test accuracy in thesis</span></div>
+      <div class="stat"><b data-count="148">0</b><span>Credits, B.Sc. in CSE</span></div>
+    </div>
+  </div>
+</div>
 
-	</canvas>
-	<div id="personalinfo" class="container">
-		<div class=".d-sm-block ektufakdei"></div>
-		<div class="row">
-			<div class="col-sm-2"></div>
-			<div class="col-sm-8 px-0 mx-auto ">
+<!-- ABOUT -->
+<section id="about" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow mono">About me</span><h2>Engineering by day,<br>curious about models always.</h2></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text card reveal">
+        <p>I'm a software engineer with a B.Sc. in Computer Science and Engineering from Daffodil International University. Over almost three years at DevsNest OPC I grew from intern to Software Engineer, shipping features for commercial web applications, integrating REST APIs, and taking part in code review, debugging and releases.</p>
+        <p>My undergraduate thesis applied machine learning to a real problem: predicting whether a business loan will be approved, using data I collected by hand from a Bangladeshi bank. I trained and compared five classifiers and evaluated them with confusion matrices, precision, recall and F1.</p>
+        <p>Next, I want to go deeper into <strong>mathematics, data science and machine learning</strong> through postgraduate study at the University of Augsburg.</p>
+      </div>
+      <ul class="facts card reveal">
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></span><div><small>Most recently</small><b>Software Engineer, DevsNest OPC</b></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><div><small>Degree</small><b>B.Sc. CSE · EQF level 6</b></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-6"/></svg></span><div><small>Research focus</small><b>Classification models for banking data</b></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></span><div><small>Languages</small><b>Bengali (native) · English (C1)</b></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><small>Based in</small><b>Dhaka, Bangladesh</b></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-				<!--div class="info-container"-->
-				<div class="col-sm">
-					<h1 class="ml8">
-						<span class="letters-container">
-							<span class="letters letters-left">Hi</span>
-							<span class="letters bang">!</span>
-						</span>
-						<span class="circle circle-white"></span>
-						<span class="circle circle-dark"></span>
-						<span class="circle circle-container"><span class="circle circle-dark-dashed"></span></span>
-					</h1>
-				</div>
-				<div class="col-12">
-					<h1 class="ml5">
-						<span class="text-wrapper">
-							<span class="line line1"></span>
-							<span class="letters letters-left">I am</span>
-							<span class="letters letters-right">Farhana Benzir</span>
-							<span class="line line2"></span>
-						</span>
-					</h1>
-				</div>
-				<div class="col-sm-1"></div>
-				<div class="col-sm-12" style="margin-bottom:10px;"></div>
-				<div class="icon-bar col-10 col-sm-11">
-					<a href="https://www.linkedin.com/in/fs-benzir-52938917a" target="_blank">
-						<img class="icon" src="img/social/linkden.png" alt="">
-					</a>
-					<a href="https://www.facebook.com/Happy.benzir/" target="_blank">
-						<img class="icon2" src="img/social/facebook.png" alt="">
-					</a>
-					<a href="https://github.com/happybenzir" target="_blank">
-						<img class="icon" src="img/social/github.png" alt="">
-					</a>
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow mono">Experience</span><h2>Where I've built things</h2></div>
+      <p>From supporting a dev team as an intern to owning features in production web applications.</p>
+    </div>
+    <div class="timeline">
+      <article class="job reveal">
+        <div class="job-when mono">Jan 2024 — Nov 2026<b>~3 years</b></div>
+        <div class="card">
+          <h3>DevsNest OPC</h3>
+          <div class="org">Dhaka, Bangladesh · Intern → Software Engineer</div>
+          <div class="ladder">
+            <div class="rung now">
+              <span class="r-title">Software Engineer</span><span class="r-when">Jan 2026 – Nov 2026</span>
+              <p>Developed and maintained features for commercial web applications. Integrated and tested REST APIs; took part in code review, debugging and releases.</p>
+            </div>
+            <div class="rung">
+              <span class="r-title">Junior Software Engineer</span><span class="r-when">Jul 2024 – Dec 2025</span>
+              <p>Implemented web application features and fixes as part of the engineering team. Worked with APIs, Git/GitHub and server deployment.</p>
+            </div>
+            <div class="rung">
+              <span class="r-title">Intern Software Engineer</span><span class="r-when">Jan 2024 – Jun 2024</span>
+              <p>Supported the development team on web application tasks, testing and bug fixing.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="job reveal">
+        <div class="job-when mono">Oct 2021 — Dec 2021<b>3 months</b></div>
+        <div class="card">
+          <h3>Intern</h3>
+          <div class="org">Picky Solutions IT · Mohammadpur, Dhaka</div>
+          <ul><li>Assisted in the development of two e-commerce projects.</li></ul>
+        </div>
+      </article>
+      <article class="job reveal">
+        <div class="job-when mono">2018 — 2022<b>4 years</b></div>
+        <div class="card">
+          <h3>Research Assistant, Data Science &amp; ML</h3>
+          <div class="org">Daffodil International University · Research Faculty</div>
+          <ul><li>Assisted faculty members with data science and machine learning research work.</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
-					<a href="https://api.whatsapp.com/send/?phone=8801624517141&text=Hello%21+Farhana+Sultana+Benzir%2C+Let%27s+Chat+on+Whatsapp.&app_absent=0" target="_blank">
-						<img class="icon2" src="img/social/whatsapp.png" alt="">
-					</a>
-					<a href="https://t.me/HappyBenzir" target="_blank">
-						<img class="icon" src="img/social/telegram.png" alt="">
-					</a>
-				</div>
-			</div>
-			<div class="col-sm"></div>
-		</div>
-	</div>
+<!-- RESEARCH -->
+<section id="research" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow mono">Featured research · B.Sc. thesis</span><h2>Predicting business loan approval</h2></div>
+      <p>Supervised by Zerin Nasrin Tumpa, Lecturer, Department of CSE · Daffodil International University · September 2021</p>
+    </div>
 
-	<div id="about" class="container-fluid bg-2">
-		<div class="ektufakdeiv2"></div>
-		<div class="row pt-4 pb-3">
-			<div class="col-7 col-sm-2">
-			<h1 class="text-left border border-left-0">Know Me</h1>
-			<div class="col"></div>
-		</div>
-		</div>
-		<div class="container-fluid">
-		<div class="row justify-content-center mb-5">
-			<div class="col-sm"></div>
-			<div class="col-12 col-sm-4 justify-content-center">
-				<div class="row">
-					<div class="col-12 col-sm-8">
-						<img class="img-fluid rounded-circle" src="img/20210514_125048.jpg" alt="Benzir">
-						<h5 class="p-2 text-center">Born: January 22, 1996</h5>
-					</div>
-				</div>
-			</div>
-			<div class="col-12 col-sm-6">
-				<h3 class="col-12 pt-3 pb-3  col-sm-11 text-left">I'm a Fresher Web Developer.</h3>
-				<p class="col-12 col-sm-11 text-left">I like to do programming and I do lots of research everyday to fulfill my never ending curiousity thurst. Always grind my skill sets to see myself at a better position. So I try my best to update my
-					skills as per trending upgradation.I also revise my previous projects, test their efficiency and update them on regular basis.</p>
-				<p class="col-12 col-sm-11 text-left">Recently working towards my skill buildup on some real life web applications with Reack.js, React Native, Node.js and MongoDB.
-					Past two years I have completed several web applications(HTML,CSS,JS,JQ,PHP).</p>
-				<p class="lead text-center pt-3">
-					<a class="btn btn-outline-light btn-lg" href="resume/fsbenzir_resume.pdf" target="_blank" rel="noreferrer noopener" role="button" aria-label="Resume/CV">Resume</a></p>
-			</div>
-		</div>
-		</div>
-		<div class="ektufakdei"></div>
-	</div>
-	<div id="projects" class="container">
-		<div class="container">
-			<div class="ektufakdei"></div>
-			<h1 class="pb-5 text-center">Recent Projects</h1>
-			<div class="row slideanim">
-				<div class="col-md-2"></div>
-				<div class="col-md-4 mx-auto">
-					<div class="card mb-5 bg-white">
-						<div class="card-body">
-							<h5 class="card-title">Online Food Order Website</h5>
-							<p class="card-text">It is a basic php based ecommerce website with Sgnup,Login,Admin and Cart Functionality.</p><a href="https://github.com/happybenzir/online-food-order/archive/refs/heads/main.zip" class="btn btn-outline-secondary mr-3"><i
-									class="fab fa-github"></i> Clone Project</a><a href="https://github.com/happybenzir/online-food-order" target=" _blank" class="btn btn-outline-secondary"><i class="fab fa-github"></i> Repo</a>
-							<hr>
-							<div class="pb-3"><a class="badge badge-light card-link" href="https://github.com/happybenzir/online-food-order/search?l=php" target=" _blank">PHP: 86.4 %</a><a class="badge badge-light card-link"
-									href="https://github.com/happybenzir/online-food-order/search?l=CSS" target=" _blank">CSS: 11.2 %</a><a class="badge badge-light card-link" href="https://github.com/happybenzir/online-food-order/search?l=HTML" target=" _blank">HTML: 2.4 %</a></div>
-							<p class="card-text"><a href="" target=" _blank" class="text-dark text-decoration-none"><span class="text-dark card-link mr-4"><i class="fab fa-github"></i> Stars <span
-											class="badge badge-dark">6</span></span></a><small class="text-muted">Updated on November 6, 2020</small></p>
-						</div>
-					</div>
-				</div>
+    <div class="research-hero">
+      <div class="card reveal">
+        <span class="mono" style="color:var(--warm)">The problem</span>
+        <div class="thesis-title">Machine Learning Based Approach for Predicting Business Loan Approval of Bank in Bangladesh</div>
+        <p style="color:var(--ink-2)">Banks earn most of their revenue from lending, and loans that aren't repaid cause real losses. Existing studies relied on public Kaggle and UCI datasets for personal loans; this work focuses specifically on <strong>business loans in Bangladesh</strong>, using data collected directly from a bank — reviewing roughly 20 pages of records per applicant during the pandemic to extract the relevant fields.</p>
+        <ol class="steps">
+          <li>Collect a real business-loan dataset from Islami Bank Bangladesh (Cumilla branch)</li>
+          <li>Pre-process: check null values and class imbalance</li>
+          <li>Split into training and test sets</li>
+          <li>Train five classifiers in Python (Jupyter, Google Colab)</li>
+          <li>Evaluate with confusion matrix, precision, recall and F1</li>
+        </ol>
+      </div>
+      <div class="card reveal">
+        <span class="mono" style="color:var(--warm)">The dataset</span>
+        <p style="color:var(--ink-2);margin:10px 0 16px">11 applicant features and one binary target — whether the loan was approved.</p>
+        <div class="chips">
+          <span class="chip">Client_Age</span><span class="chip">AvAgeOfSuccessor</span><span class="chip">Bsns_Type</span>
+          <span class="chip">Bsns_Location</span><span class="chip">Proptrshp_Type</span><span class="chip">Issued_Loan_Amount</span>
+          <span class="chip">Credit_history</span><span class="chip">OtherLoanAmt</span><span class="chip">Turn_Over</span>
+          <span class="chip">Witness</span><span class="chip">Mortgage_value</span><span class="chip target">→ Approval</span>
+        </div>
+        <div class="kv" style="margin-bottom:0">
+          <div><small>Features</small><b>11</b></div>
+          <div><small>Models</small><b>5</b></div>
+          <div><small>Business types</small><b>8</b></div>
+        </div>
+      </div>
+    </div>
 
-								<div class="col-md-4">
-									<div class="card mb-5 bg-white">
-										<div class="card-body">
-											<h5 class="card-title">Smart career</h5>
-											<p class="card-text">It is a basic php based ecommerce website with Sgnup,Login,Admin and Cart Functionality.</p><a href="https://github.com/happybenzir/smart-career/archive/refs/heads/main.zip" class="btn btn-outline-secondary mr-3"><i
-													class="fab fa-github"></i> Clone Project</a><a href="https://github.com/happybenzir/smart-career" target=" _blank" class="btn btn-outline-secondary"><i class="fab fa-github"></i> Repo</a>
-											<hr>
-											<div class="pb-3"><a class="badge badge-light card-link" href="https://github.com/happybenzir/smart-career/search?l=PHP" target=" _blank">PHP: 1.7 %</a><a class="badge badge-light card-link"
-													href="https://github.com/happybenzir/smart-career/search?l=CSS" target=" _blank">CSS: 2.5 %</a><a class="badge badge-light card-link" href="https://github.com/happybenzir/smart-career/search?l=html" target=" _blank">HTML: 95.8 %</a></div>
-											<p class="card-text"><a href="" target=" _blank" class="text-dark text-decoration-none"><span class="text-dark card-link mr-4"><i class="fab fa-github"></i> Stars <span
-															class="badge badge-dark">1</span></span></a><small class="text-muted">Updated on November 16, 2020</small></p>
-										</div>
-									</div>
-								</div>
-								<div class="col-md-2"></div>
+    <div class="results">
+      <div class="card reveal" id="chartCard">
+        <div class="chart-top">
+          <h3>Model performance on the test set</h3>
+          <div class="chart-legend" id="chartLegend"></div>
+        </div>
+        <div class="dotplot" id="dotplot" role="listbox" aria-label="Select a model to see its confusion matrix"></div>
+        <div class="axis"><span></span><div class="ticks" id="ticks"></div><span></span></div>
+        <p class="chart-note">Scale runs from 85% to 100% to separate close results. Select a model to inspect its confusion matrix. Random Forest was chosen as the final model.</p>
+      </div>
+      <div class="card cm reveal">
+        <h3 id="cmTitle">Random Forest</h3>
+        <div class="mono" style="color:var(--muted);margin-top:4px">Confusion matrix · 200 test samples</div>
+        <div class="cm-grid" id="cmGrid"></div>
+        <div class="cm-metrics" id="cmMetrics"></div>
+      </div>
+    </div>
+  </div>
+</section>
 
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow mono">Toolkit</span><h2>Skills &amp; technologies</h2></div>
+      <p>A web engineer's toolbox, with a data-science notebook always open alongside.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="card skill-card reveal">
+        <div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></div>
+        <h3>Programming &amp; web</h3>
+        <div class="chips"><span class="chip">Python</span><span class="chip">PHP</span><span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span></div>
+      </div>
+      <div class="card skill-card reveal">
+        <div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><path d="M7 6.5l3 4.5M7 17.5l3-4.5M14 12h3"/></svg></div>
+        <h3>Data science &amp; ML</h3>
+        <div class="chips"><span class="chip">scikit-learn style models</span><span class="chip">KNN</span><span class="chip">Random Forest</span><span class="chip">Naive Bayes</span><span class="chip">Logistic Regression</span><span class="chip">SVM</span><span class="chip">Jupyter</span><span class="chip">Google Colab</span></div>
+      </div>
+      <div class="card skill-card reveal">
+        <div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.8-.7-.7-2.8 2.5-2.5z"/></svg></div>
+        <h3>APIs &amp; tools</h3>
+        <div class="chips"><span class="chip">REST APIs</span><span class="chip">Postman</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Code review</span></div>
+      </div>
+      <div class="card skill-card reveal">
+        <div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><path d="M6 7h.01M6 17h.01"/></svg></div>
+        <h3>Servers &amp; hosting</h3>
+        <div class="chips"><span class="chip">cPanel</span><span class="chip">FTP</span><span class="chip">Cron jobs</span><span class="chip">Web hosting</span><span class="chip">Deployment</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-			</div>
-		</div>
+<!-- EDUCATION -->
+<section id="education" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow mono">Education &amp; learning</span><h2>Foundations in maths<br>and computing</h2></div>
+    </div>
+    <div class="edu-grid">
+      <div class="card edu-main reveal">
+        <span class="mono" style="color:var(--muted)">2017 — 2021 · Dhaka</span>
+        <h3>B.Sc. in Computer Science and Engineering</h3>
+        <div style="color:var(--accent);font-weight:600">Daffodil International University</div>
+        <div class="kv">
+          <div><small>CGPA</small><b>3.06<span style="font-size:.8rem;color:var(--muted)"> / 4</span></b></div>
+          <div><small>Credits</small><b>148</b></div>
+          <div><small>EQF</small><b>Level 6</b></div>
+        </div>
+        <p style="color:var(--muted);font-size:.88rem">4-year programme taught in English · Degree conferred 9 January 2022</p>
+        <div class="course-h mono">Mathematics</div>
+        <div class="chips">
+          <span class="chip">Calculus</span><span class="chip">Linear Algebra</span><span class="chip">Complex Variables</span><span class="chip">Differential Equations</span><span class="chip">Engineering Maths</span><span class="chip">Discrete Maths</span><span class="chip">Statistics &amp; Probability</span><span class="chip">Numerical Methods</span>
+        </div>
+        <div class="course-h mono">Computer science</div>
+        <div class="chips">
+          <span class="chip">Data Structures</span><span class="chip">Algorithms</span><span class="chip">OOP</span><span class="chip">DBMS</span><span class="chip">Computer Networks</span><span class="chip">Operating Systems</span><span class="chip">Software Engineering</span><span class="chip">Artificial Intelligence</span><span class="chip">Data Mining</span>
+        </div>
+      </div>
+      <div class="card reveal">
+        <span class="mono" style="color:var(--muted)">Courses &amp; certificates</span>
+        <div style="margin-top:14px">
+          <div class="cert"><span class="yr">Nov 2021</span><div><b>Front-End Web UI Frameworks and Tools: Bootstrap 4</b><span>Coursera · The Hong Kong University of Science and Technology</span></div></div>
+          <div class="cert"><span class="yr">Sep 2020</span><div><b>Programming for Everybody (Getting Started with Python)</b><span>Coursera</span></div></div>
+          <div class="cert"><span class="yr">Aug 2020</span><div><b>Core Python</b><span>BASIS Institute of Technology and Management</span></div></div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <span class="mono" style="color:var(--muted)">Languages · CEFR self-assessed</span>
+        <div class="lang-bars" style="margin-top:16px">
+          <div class="lang"><span>Bengali</span><div class="bar"><i style="width:100%"></i></div><span class="mono">Native</span></div>
+          <div class="lang"><span>English</span><div class="bar"><i style="width:83%"></i></div><span class="mono">C1</span></div>
+        </div>
+        <p style="color:var(--muted);font-size:.85rem;margin-top:14px">Degree taught entirely in English.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
+<!-- LEADERSHIP -->
+<section id="leadership">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow mono">Beyond code</span><h2>Leadership &amp; activities</h2></div>
+    </div>
+    <div class="lead-grid">
+      <div class="card reveal">
+        <span class="mono">2019 — 2021</span>
+        <h3>Board Member, DIU Model United Nations</h3>
+        <div class="org">Daffodil International University</div>
+        <p>Delegate at two international MUN conferences (including as delegate of Iceland at ULAB) and Assistant General Secretary of Daffodil IMUN 2020.</p>
+      </div>
+      <div class="card reveal">
+        <span class="mono">2018 — 2019</span>
+        <h3>Associate Member, DIU Girls' Computer Programming Club</h3>
+        <div class="org">Daffodil International University</div>
+        <p>Part of a community supporting women in competitive programming and problem solving.</p>
+      </div>
+      <div class="card reveal">
+        <span class="mono">2008 — 2012</span>
+        <h3>Member, Nawab Faizunnesa Debating Club</h3>
+        <div class="org">Runner-up, inter-district debating competition</div>
+        <p>Early training in structured argument and public speaking.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
+<!-- CONTACT -->
+<section id="contact" class="alt contact">
+  <div class="wrap">
+    <span class="eyebrow mono reveal" style="justify-content:center">Contact</span>
+    <h2 class="reveal">Let's build something <em>meaningful</em>.</h2>
+    <p class="reveal">Open to conversations about research, postgraduate opportunities, and software engineering roles.</p>
+    <div class="cta reveal">
+      <a href="mailto:fsbenzir@gmail.com" class="btn primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        fsbenzir@gmail.com
+      </a>
+      <button class="btn" id="copyBtn" type="button" style="cursor:pointer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+        Copy email
+      </button>
+      <a href="https://www.linkedin.com/in/fs-benzir-52938917a" target="_blank" rel="noopener" class="btn">LinkedIn ↗</a>
+      <a href="https://github.com/happybenzir" target="_blank" rel="noopener" class="btn">GitHub ↗</a>
+    </div>
+    <div class="copy-ok" id="copyOk" aria-live="polite"></div>
+  </div>
+</section>
+</main>
 
-		
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Farhana Sultana Benazir</span>
+    <a href="#top" style="text-decoration:none">Back to top ↑</a>
+  </div>
+</footer>
 
+<script>
+(function(){
+  const root = document.documentElement;
+  const css = n => getComputedStyle(root).getPropertyValue(n).trim();
 
-	</div>
+  /* ---------- theme ---------- */
+  const moon = '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>';
+  const sun = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>';
+  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  const paintIcon = () => { document.getElementById('themeIcon').innerHTML = isDark() ? sun : moon; };
+  try { const t = localStorage.getItem('fsb-theme'); if (t) root.dataset.theme = t; } catch(e){}
+  paintIcon();
+  document.getElementById('themeBtn').addEventListener('click', () => {
+    root.dataset.theme = isDark() ? 'light' : 'dark';
+    try { localStorage.setItem('fsb-theme', root.dataset.theme); } catch(e){}
+    paintIcon(); renderCM(); renderChart(false);
+  });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { paintIcon(); renderCM(); renderChart(false); });
 
-	<div>
-		<div id="skills" class="ektufakdeiv3"></div>
-		<div class="container">
-			<div class="col-12 col-sm-8 mx-auto">
-				<h1 class="pb-1">Skills</h1>
-				<ul class="nav nav-tabs" role="tablist">
-					<li class="nav-item">
-						<a href="#hard-skills" role="tab" data-toggle="tab" class="skills-tab lead nav-link active">Technical Skills</a>
-					</li>
-					<li class="nav-item">
-						<a href="#soft-skills" role="tab" data-toggle="tab" class="skills-tab lead nav-link">Soft Skills</a>
-					</li>
-				</ul>
-				<div class="tab-content">
-					<div id="hard-skills" role="tabpanel" class="fade tab-pane active show">
-						<div class="pt-3 px-1 row">
-							<div class="col-sm-12 col-12">
-								<div style="width: 95%;">
-									<p class="lead mb-2 mt-2"><h1 class="text-left">Web Front-end</h1>
-										<span class="badge badge-warning p-2">HTML5</span>
-										<span class="badge badge-primary p-2">CSS3</span>
-										<span class="badge badge-secondary p-2">BootStrap</span>
-										<span class="badge badge-warning p-2">JavaScript</span>
-										
-										
-									</p>
-									<div class="progress-bar-animation progress mb-2 mt-3">
-										<div role="progressbar" class="progress-bar" style="width: 80%;">80%</div>
-									</div>
-								</div>
-								<div class="col-12 text-center">
-									<span style="padding:5px; color: #e96228;">
-										<i class="fab fa-html5 fa-7x"></i>
-									</span>
-									<span style="padding:5px; color: #007bff;">
-										<i class="fab fa-css3-alt fa-7x"></i>
-									</span>
-									<span style="padding:5px; color: #8954d5;">
-										<i class="fab fa-bootstrap fa-7x"></i>
-									</span>
-									<span style="padding:5px; color: #efd81d;">
-										<i class="fab fa-js-square fa-7x"></i>
-									</span>
-									
-							</div>
-								<div style="width: 95%;">
-									<p class="lead mb-2 mt-5"><h1 class="text-left">Web Back-end</h1>
-										<span class="badge badge-warning p-2">PHP</span>
-				
-										<span class="badge badge-secondary p-2">MySQL</span>
-										
-									</p>
-									<div class=" progress-bar-animation progress mb-3 mt-3">
-										<div role="progressbar" class="progress-bar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 40%;">40%</div>
-									</div>
-								</div>
-								<div class="col-12 text-center">
-									<span style="padding:5px; color: #7377ad;">
-										<i class="fab fa-php fa-7x"></i>
-									</span>
-									<span style="padding:5px; color: #e9ecef;">
-										<i class="fas fa-database fa-7x"></i>
-									</span>
-									
-							</div>
-								<h1 class="text-left mt-5">Programming Languages</h1>
-								<div style="width: 95%;">
-									<p class="lead mb-1 mt-2">C/C++</p>
-									<div class=" progress-bar-animation progress">
-										<div role="progressbar" class="progress-bar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" style="width: 80%;">80%</div>
-									</div>
-								</div>
-								
-								<div style="width: 95%;">
-									<p class="lead mb-1 mt-2">Python</p>
-									<div class=" progress-bar-animation progress">
-										<div role="progressbar" class="progress-bar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 40%;">40%</div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-					<div id="soft-skills" role="tabpanel" class="fade tab-pane">
-						<div class="pt-3 px-1 row">
-							<div class="col-sm-12 col-12">
-								<div style="width: 95%;">
-									<p class="lead mb-1 mt-2">Goal-Oriented</p>
-									<div class=" progress-bar-animation progress">
-										<div role="progressbar" class="progress-bar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%;"></div>
-									</div>
-								</div>
-								<div style="width: 95%;">
-									<p class="lead mb-1 mt-2">Collaboration</p>
-									<div class=" progress-bar-animation progress">
-										<div role="progressbar" class="progress-bar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 90%;"></div>
-									</div>
-								</div>
-								<div style="width: 95%;">
-									<p class="lead mb-1 mt-2">Positivity</p>
-									<div class=" progress-bar-animation progress">
-										<div role="progressbar" class="progress-bar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 75%;"></div>
-									</div>
-								</div>
-								<div style="width: 95%;">
-									<p class="lead mb-1 mt-2">Adaptability</p>
-									<div class=" progress-bar-animation progress">
-										<div role="progressbar" class="progress-bar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width: 85%;"></div>
-									</div>
-								</div>
-								<div style="width: 95%;">
-									<p class="lead mb-1 mt-2">Problem Solving</p>
-									<div class=" progress-bar-animation progress">
-										<div role="progressbar" class="progress-bar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 75%;"></div>
-									</div>
-								</div>
-								<div style="width: 95%;">
-									<p class="lead mb-1 mt-2">Empathy</p>
-									<div class=" progress-bar-animation progress">
-										<div role="progressbar" class="progress-bar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 90%;"></div>
-									</div>
-								</div>
-								<div style="width: 95%;">
-									<p class="lead mb-1 mt-2">Organization</p>
-									<div class=" progress-bar-animation progress">
-										<div role="progressbar" class="progress-bar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" style="width: 70%;"></div>
-									</div>
-								</div>
-								<div style="width: 95%;">
-									<p class="lead mb-1 mt-2">Creativity</p>
-									<div class=" progress-bar-animation progress">
-										<div role="progressbar" class="progress-bar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 90%;"></div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
+  /* ---------- nav ---------- */
+  const nav = document.querySelector('header.nav');
+  const links = document.getElementById('navLinks');
+  const menuBtn = document.getElementById('menuBtn');
+  addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 10), {passive:true});
+  menuBtn.addEventListener('click', () => { const o = links.classList.toggle('open'); menuBtn.setAttribute('aria-expanded', o); });
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { links.classList.remove('open'); menuBtn.setAttribute('aria-expanded', false); }));
+  const secs = [...document.querySelectorAll('main section[id]')];
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.querySelectorAll('a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+  }), {rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(s => spy.observe(s));
 
-		</div>
-	</div>
+  /* ---------- reveal + counters ---------- */
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in'); io.unobserve(e.target);
+    e.target.querySelectorAll('[data-count]').forEach(countUp);
+    if (e.target.id === 'chartCard') renderChart(true);
+  }), {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  function countUp(el){
+    const end = +el.dataset.count, pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
+    if (reduce) { el.textContent = pre + end + suf; return; }
+    const t0 = performance.now(), d = 1400;
+    (function f(t){ const p = Math.min((t - t0) / d, 1), v = Math.round(end * (1 - Math.pow(1 - p, 3)));
+      el.textContent = pre + v + suf; if (p < 1) requestAnimationFrame(f); })(t0);
+  }
 
-	
+  /* ---------- thesis data ---------- */
+  const models = [
+    {name:'KNN',                 acc:94, prec:98,  rec:90, f1:94, tp:104, tn:83, fp:11, fn:2},
+    {name:'Random Forest',       acc:98, prec:99,  rec:97, f1:98, tp:112, tn:84, fp:3,  fn:1, chosen:true},
+    {name:'Naive Bayes',         acc:98, prec:99,  rec:98, f1:99, tp:113, tn:84, fp:2,  fn:1},
+    {name:'Logistic Regression', acc:96, prec:99,  rec:95, f1:97, tp:109, tn:84, fp:6,  fn:1},
+    {name:'SVM',                 acc:97, prec:100, rec:96, f1:99, tp:110, tn:85, fp:5,  fn:0},
+  ];
+  const metrics = [
+    {k:'acc',  label:'Accuracy',  c:'--ink'},
+    {k:'prec', label:'Precision', c:'--accent'},
+    {k:'rec',  label:'Recall',    c:'--warm'},
+    {k:'f1',   label:'F1',        c:'--violet'},
+  ];
+  const MIN = 85, MAX = 100, pos = v => ((v - MIN) / (MAX - MIN)) * 100;
+  let sel = 1;
 
-	<div id="hobby">
-		<div class="container">
-			<div class="ektufakdei"></div>
-			<div class="text-center">
-				<h1>Things I Do As Hobby</h1>
-				<div class="ektufakdeiv2"></div>
-				<div class="row">
-					<div class="col-12 col-sm-4 mb-5">
-						<h4 class="pb-3">I like playing shooting games COD4 & PUBG</h4>
-						<img src="img/hobby/gaming.webp" class="img-responsive" style="width:100%" alt="Image">
-					</div>
-					<div class="col-12 col-sm-4 mb-5">
-						<h4 class="pb-3">I like watching lots of movies, tv series and animes</h4>
-						<img src="img/hobby/movies.jpg" class="img-responsive" style="width:100%" alt="Image">
-					</div>
-					<div class="col-12 col-sm-4 mb-5">
-						<h4 class="pb-3">I like making vector illustration and animating things</h4>
-						<img src="img/hobby/illustration.jpg" class="img-responsive" style="width:100%" alt="Image">
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
+  document.getElementById('chartLegend').innerHTML = metrics.map(m => `<span><i style="background:var(${m.c})"></i>${m.label}</span>`).join('');
+  document.getElementById('ticks').innerHTML = [85,90,95,100].map(t => `<span style="left:${pos(t)}%">${t}%</span>`).join('');
+  const plot = document.getElementById('dotplot');
+  plot.innerHTML = models.map((m, i) => {
+    const short = innerWidth < 600 ? m.name.replace('Logistic Regression','Log. Reg.').replace('Random Forest','Rand. Forest') : m.name;
+    return `<button class="row" role="option" data-i="${i}" aria-selected="${i===sel}">
+      <span class="name">${short}</span>
+      <div class="track"><span class="rng"></span>${metrics.map(mt => `<span class="pt" data-k="${mt.k}" title="${mt.label}: ${m[mt.k]}%" style="left:0;background:var(${mt.c})"></span>`).join('')}</div>
+      <span class="acc">${m.acc}%</span></button>`;
+  }).join('');
+  plot.querySelectorAll('.row').forEach(r => r.addEventListener('click', () => { sel = +r.dataset.i; renderChart(false); renderCM(); }));
 
-	
-	<div class="container-fluid bg-2">
-		<div class="ektufakdei d-none-xs"></div>
-		<h2 id="link" class="text-center">REACH TO ME</h2>
-		<div class="ektufakdeiv3"></div>
+  function renderChart(animate){
+    plot.querySelectorAll('.row').forEach((r, i) => {
+      const m = models[i];
+      r.classList.toggle('sel', i === sel); r.setAttribute('aria-selected', i === sel);
+      const vals = metrics.map(mt => m[mt.k]), lo = Math.min(...vals), hi = Math.max(...vals);
+      const rng = r.querySelector('.rng'); rng.style.left = pos(lo) + '%'; rng.style.width = (pos(hi) - pos(lo)) + '%';
+      r.querySelectorAll('.pt').forEach((p, j) => {
+        const go = () => p.style.left = pos(m[p.dataset.k]) + '%';
+        animate && !reduce ? setTimeout(go, 120 * i + 60 * j) : go();
+      });
+    });
+  }
 
-		<div class="ektufakdeiv2"></div>
-		<div class="row">
-			<div class="col-12 col-sm-2 offset-sm-4">
-				<h6 class="text-uppercase font-weight-bold">Useful links</h6>
-				<hr class="deep-purple accent-2 mb-4 mt-0 d-inline-block mx-auto" style="width: 60px;">
-				<p><i class="fab fa-telegram-plane"> Telegram: </i> <a href="https://t.me/HappyBenzir" target="_blank"> click</a></p>
-				<p><i class="fab fa-github-alt"> Github: </i><a href="https://github.com/happybenzir" target="_blank"> click</a></p>
-				<p><i class="fab fa-linkedin-in"> Linkedin: </i> <a href="https://www.linkedin.com/in/fs-benzir-52938917a" target="_blank"> click</a></p>
+  function renderCM(){
+    const m = models[sel];
+    document.getElementById('cmTitle').innerHTML = m.name + (m.chosen ? '<span class="winner">★ Selected model</span>' : '');
+    const max = Math.max(m.tp, m.tn, m.fp, m.fn);
+    const acc = css('--accent'), warm = css('--warm'), ink = css('--ink'), surf = css('--surface');
+    const cell = (v, lab, good) => {
+      const a = 0.12 + 0.78 * (v / max);
+      const bg = `color-mix(in srgb, ${good ? acc : warm} ${Math.round(a*100)}%, ${surf})`;
+      const fg = a > 0.55 ? (isDark() ? '#0b0b0a' : '#fff') : ink;
+      return `<div class="cell" style="background:${bg};color:${fg}"><b>${v}</b><small>${lab}</small></div>`;
+    };
+    document.getElementById('cmGrid').innerHTML =
+      `<span></span><span class="lbl">Pred. approved</span><span class="lbl">Pred. rejected</span>` +
+      `<span class="lbl">Actual approved</span>${cell(m.tp,'True pos.',true)}${cell(m.fn,'False neg.',false)}` +
+      `<span class="lbl">Actual rejected</span>${cell(m.fp,'False pos.',false)}${cell(m.tn,'True neg.',true)}`;
+    document.getElementById('cmMetrics').innerHTML = metrics.map(mt => `<div><small>${mt.label}</small><b>${m[mt.k]}%</b></div>`).join('');
+  }
+  renderCM();
 
-			</div>
-			<div class="col-12 col-sm-4">
-				<h6 class="text-uppercase font-weight-bold">Contact</h6>
-				<hr class="deep-purple accent-2 mb-4 mt-0 d-inline-block mx-auto" style="width: 60px;">
-				<p> <i class="fas fa-home mr-3"></i> Dhaka, Bangladesh</p>
-				<p> <i class="fas fa-phone mr-3"></i> +88 01624517141</p>
-				
-				<p> <i class="fas fa-envelope mr-3"></i> farhana15-9698@diu.edu.bd</p>
-				
-			</div>
-			
-		<div style="padding:20px;" class="container text-center text-md-left"></div>
-		<!-- Footer Links -->
-		<!-- Copyright -->
-		<div class="row modifydate footer-copyright lastfooter text-center">
-			<hr class="mb-4 mt-0 d-inline-block mx-auto" style="width: 400px;">
-			<p class="col-12" id="showHere"></p>
-			<div class="col-12">© 2020 Copyright:Farhana Sultana Benzir || Website Design and developed by Farhana Sultana Benzir</div>
-		</div>
-	</div>
+  /* ---------- hero canvas: animated decision boundary ---------- */
+  const cv = document.getElementById('boundary'), ctx = cv.getContext('2d');
+  const accEl = document.getElementById('vizAcc');
+  let W, H, DPR;
+  function size(){ DPR = Math.min(devicePixelRatio || 1, 2); const r = cv.getBoundingClientRect(); W = r.width; H = r.height; cv.width = W * DPR; cv.height = H * DPR; ctx.setTransform(DPR,0,0,DPR,0,0); }
+  size(); addEventListener('resize', size);
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const gauss = () => { let u = 0, v = 0; while(!u) u = rnd(); while(!v) v = rnd(); return Math.sqrt(-2*Math.log(u)) * Math.cos(2*Math.PI*v); };
+  const pts = [];
+  for (let i = 0; i < 70; i++){
+    const cls = i % 2;
+    const cx = cls ? 0.68 : 0.32, cy = cls ? 0.32 : 0.68;
+    pts.push({x: cx + gauss()*0.13, y: cy + gauss()*0.13, cls, ph: rnd()*Math.PI*2});
+  }
+  // true separator: x - y = 0  ->  line from learned angle converging to it
+  let t0 = performance.now();
+  function frame(now){
+    const t = (now - t0) / 1000;
+    const learn = reduce ? 1 : Math.min(1, (t % 9) / 4.5);
+    const ease = 1 - Math.pow(1 - learn, 3);
+    const ang = (-0.15 + ease * (Math.PI/4 + 0.15));          // converge to 45°
+    const off = (1 - ease) * 0.18;
+    const nx = Math.sin(ang), ny = -Math.cos(ang);             // normal of boundary
+    ctx.clearRect(0,0,W,H);
+    // shaded half-planes
+    const A = css('--accent'), R = css('--warm'), I = css('--ink');
+    const side = (x,y) => (x - 0.5) * nx + (y - 0.5) * ny - off;
+    const dx = Math.cos(ang), dy = Math.sin(ang);
+    const p0 = {x:0.5 + nx*off - dx*2, y:0.5 + ny*off - dy*2}, p1 = {x:0.5 + nx*off + dx*2, y:0.5 + ny*off + dy*2};
+    ctx.save(); ctx.globalAlpha = 0.07;
+    ctx.fillStyle = R; ctx.beginPath(); ctx.moveTo(p0.x*W,p0.y*H); ctx.lineTo(p1.x*W,p1.y*H); ctx.lineTo((p1.x+nx*4)*W,(p1.y+ny*4)*H); ctx.lineTo((p0.x+nx*4)*W,(p0.y+ny*4)*H); ctx.fill();
+    ctx.fillStyle = A; ctx.beginPath(); ctx.moveTo(p0.x*W,p0.y*H); ctx.lineTo(p1.x*W,p1.y*H); ctx.lineTo((p1.x-nx*4)*W,(p1.y-ny*4)*H); ctx.lineTo((p0.x-nx*4)*W,(p0.y-ny*4)*H); ctx.fill();
+    ctx.restore();
+    // grid
+    ctx.strokeStyle = I; ctx.globalAlpha = 0.06; ctx.lineWidth = 1;
+    for (let g = 1; g < 6; g++){ ctx.beginPath(); ctx.moveTo(g*W/6,0); ctx.lineTo(g*W/6,H); ctx.moveTo(0,g*H/6); ctx.lineTo(W,g*H/6); ctx.stroke(); }
+    ctx.globalAlpha = 1;
+    // margin lines + boundary
+    ctx.setLineDash([5,6]); ctx.strokeStyle = I; ctx.globalAlpha = 0.25;
+    [-0.07, 0.07].forEach(m => { ctx.beginPath(); ctx.moveTo((p0.x+nx*m)*W,(p0.y+ny*m)*H); ctx.lineTo((p1.x+nx*m)*W,(p1.y+ny*m)*H); ctx.stroke(); });
+    ctx.setLineDash([]); ctx.globalAlpha = 1; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.moveTo(p0.x*W,p0.y*H); ctx.lineTo(p1.x*W,p1.y*H); ctx.stroke();
+    // points
+    let correct = 0;
+    pts.forEach(p => {
+      const jx = reduce ? 0 : Math.sin(t*0.8 + p.ph) * 0.004, jy = reduce ? 0 : Math.cos(t*0.7 + p.ph) * 0.004;
+      const x = (p.x + jx) * W, y = (p.y + jy) * H;
+      const pred = side(p.x, p.y) > 0 ? 1 : 0; const ok = pred === p.cls; if (ok) correct++;
+      ctx.beginPath(); ctx.arc(x, y, ok ? 5.5 : 7, 0, Math.PI*2);
+      ctx.fillStyle = p.cls ? R : A; ctx.fill();
+      if (!ok){ ctx.lineWidth = 2; ctx.strokeStyle = I; ctx.stroke(); }
+    });
+    accEl.textContent = 'acc ' + Math.round(100 * correct / pts.length) + '%';
+    if (!reduce) requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
 
-
-	<script type="text/javascript" src="js/popper.min.js"></script>
-	<script type="text/javascript" src="js/mdb.min.js"></script>
-	<script type="text/javascript" src="js/scripts.js"></script>
-
+  /* ---------- copy email ---------- */
+  document.getElementById('copyBtn').addEventListener('click', async () => {
+    const ok = document.getElementById('copyOk');
+    try { await navigator.clipboard.writeText('fsbenzir@gmail.com'); ok.textContent = 'Email copied to clipboard ✓'; }
+    catch(e){ ok.textContent = 'fsbenzir@gmail.com'; }
+    setTimeout(() => ok.textContent = '', 2500);
+  });
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
 </body>
-
 </html>
