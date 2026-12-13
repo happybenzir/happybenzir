@@ -25,7 +25,7 @@ I'm a **software engineer** from Dhaka, Bangladesh, with a **B.Sc. in Computer S
 - 🛠️ Building and maintaining features for commercial web applications
 - 🔌 Integrating and testing **REST APIs**; code review, debugging and releases
 - 📊 Wrote my thesis on **machine learning for business loan approval prediction** using a real bank dataset
-- 🎓 Seeking to deepen my knowledge of **mathematics, data science and ML** through postgraduate study at the University of Augsburg
+- 🎓 I aim to deepen my technical and analytical expertise through postgraduate studies abroad
 - 🗣️ Bengali (native) · English (C1)
 
 ---
